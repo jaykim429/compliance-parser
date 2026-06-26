@@ -1,0 +1,30 @@
+{
+  "name": "kordoc-parsing",
+  "version": "0.1.0",
+  "description": "한국 공문서(HWP/HWPX/PDF/DOCX/XLS) 파싱 + 구조 기반 청킹 + blocks→HTML 복원 (kordoc 기반)",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "demo": "tsx src/cli.ts"
+  },
+  "keywords": ["hwp", "hwpx", "pdf", "korean", "parser", "chunking", "rag", "embedding", "kordoc"],
+  "license": "MIT",
+  "dependencies": {
+    "kordoc": "file:./kordoc"
+  },
+  "optionalDependencies": {
+    "@hyzyla/pdfium": "2.1.13",
+    "pdfjs-dist": "4.10.38",
+    "sharp": "0.34.5"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.10",
+    "tsx": "^4.19.0",
+    "typescript": "5.5.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
